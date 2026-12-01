@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE NP LEGACY — Premium Streetwear & Velvet Zipper Hoodies | Shamli</title>
+<meta name="description" content="Velvet premium zipper hoodies at flat ₹1,199. Prepaid orders only. Express pan-India dispatch. Flagship store: Punjabi Colony, Shamli, Uttar Pradesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: { alabaster:'#FAF8F5', olive:'#1B362D', gold:'#C87D32', ink:'#1A1A17' },
+    fontFamily: { serif:['"Playfair Display"','serif'], sans:['Inter','sans-serif'] }
+  } }
+}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{background:#FAF8F5;color:#1A1A17;font-family:'Inter',sans-serif}
+  .glass{background:rgba(250,248,245,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .size-pill{transition:all .15s}
+  .size-pill.active{background:#1B362D;color:#fff;border-color:#1B362D}
+  .img-zoom img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .img-zoom:hover img{transform:scale(1.08)}
+  .drawer{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
+  .toast{transition:all .3s}
+  .tab.active{background:#1B362D;color:#fff;border-color:#1B362D}
+  .fade-in{animation:fade .5s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .img-fallback{background:linear-gradient(135deg,#1B362D,#C87D32)}
+</style>
+</head>
+<body class="antialiased">
+
+<!-- TOP STRIP -->
+<div class="bg-olive text-white text-[10px] sm:text-xs tracking-[.14em] font-medium overflow-hidden">
+  <div class="py-2.5 text-center px-3">WINTER DROP 2026: VELVET PREMIUM ZIPPER HOODIES AT FLAT ₹1,199/- &nbsp;•&nbsp; PREPAID ORDERS ONLY &nbsp;•&nbsp; VISIT OUR SHAMLI STORE</div>
+</div>
+
+<!-- NAVBAR -->
+<header class="glass sticky top-0 z-40 border-b border-black/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <button id="menuBtn" class="lg:hidden p-2 -ml-2" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a href="#top" class="flex items-baseline gap-2">
+        <span class="font-serif font-bold text-xl sm:text-2xl tracking-wide text-olive">THE NP LEGACY</span>
+        <span class="hidden sm:inline text-[9px] tracking-[.25em] text-gold font-semibold border border-gold/40 rounded-full px-2 py-0.5">EST. SHAMLI</span>
+      </a>
+    </div>
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
+      <a href="#shop" data-filter="all" class="navlink hover:text-gold transition">Shop All</a>
+      <a href="#shop" data-filter="zipper" class="navlink hover:text-gold transition">Zipper Hoodies</a>
+      <a href="#shop" data-filter="oversized" class="navlink hover:text-gold transition">Oversized Tees & Knits</a>
+      <a href="#shop" data-filter="winter" class="navlink hover:text-gold transition">Winter Drop</a>
+      <a href="#store" class="hover:text-gold transition">Shamli Store</a>
+    </nav>
+    <div class="flex items-center gap-1 sm:gap-2">
+      <button id="searchBtn" class="p-2 hover:text-gold" aria-label="Search">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+      <button id="wishBtn" class="relative p-2 hover:text-gold" aria-label="Wishlist">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6.5 5.5 5.5 0 0121.5 12C19 16.5 12 21 12 21z"/></svg>
+        <span id="wishCount" class="hidden absolute -top-0.5 -right-0.5 bg-gold text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+      </button>
+      <button id="cartBtn" class="relative flex items-center gap-2 bg-olive text-white rounded-full pl-3 pr-4 py-2 text-sm font-semibold hover:bg-olive/90 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+        <span class="hidden sm:inline">Bag</span>
+        <span id="cartCount" class="bg-gold text-white text-[11px] font-bold min-w-[20px] h-5 px-1 rounded-full flex items-center justify-center">0</span>
+      </button>
+    </div>
+  </div>
+  <!-- search panel -->
+  <div id="searchPanel" class="hidden border-t border-black/5">
+    <div class="max-w-3xl mx-auto px-4 py-3">
+      <input id="searchInput" type="text" placeholder="Search hoodies, jackets, colours…" class="w-full bg-white border border-black/10 rounded-full px-5 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60">
+    </div>
+  </div>
+  <!-- mobile menu -->
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-black/5 bg-alabaster px-4 py-4 space-y-3 text-sm font-medium">
+    <a href="#shop" data-filter="all" class="navlink block">Shop All</a>
+    <a href="#shop" data-filter="zipper" class="navlink block">Zipper Hoodies</a>
+    <a href="#shop" data-filter="oversized" class="navlink block">Oversized Tees & Knits</a>
+    <a href="#shop" data-filter="winter" class="navlink block">Winter Drop</a>
+    <a href="#store" class="block">Shamli Store</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- CATEGORY STRIP -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 pt-6">
+  <div id="catStrip" class="flex gap-3 sm:gap-4 overflow-x-auto no-scrollbar pb-2 sm:grid sm:grid-cols-3 lg:grid-cols-6"></div>
+</section>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 mt-5">
+  <div class="relative rounded-3xl overflow-hidden min-h-[520px] sm:min-h-[580px] flex items-end img-fallback">
+    <img id="heroImg" src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1600&q=85" alt="Model wearing velvet zipper hoodie" class="absolute inset-0 w-full h-full object-cover object-top">
+    <div class="absolute inset-0 bg-gradient-to-r from-olive/95 via-olive/70 to-gold/20"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+    <div class="relative z-10 p-6 sm:p-12 lg:p-16 max-w-2xl text-white fade-in">
+      <span class="inline-block bg-gold text-white text-[11px] font-bold tracking-[.2em] px-4 py-1.5 rounded-full mb-5">UNISEX WINTER COLLECTION</span>
+      <h1 class="font-serif font-bold text-4xl sm:text-6xl leading-[1.05]">Velvet Premium<br>Zipper Hoodies</h1>
+      <p class="mt-5 text-white/85 text-base sm:text-lg max-w-md leading-relaxed">Heavyweight 380 GSM soft-touch velvet fleece. Engineered for everyday street comfort.</p>
+      <div class="mt-6 flex items-end gap-3">
+        <span class="text-4xl sm:text-5xl font-extrabold">Flat ₹1,199/-</span>
+        <span class="text-lg text-white/60 line-through pb-1">₹2,499</span>
+        <span class="bg-white/15 backdrop-blur text-xs font-bold px-2.5 py-1 rounded-full mb-1.5">52% OFF</span>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#shop" data-filter="zipper" class="navlink bg-gold hover:bg-[#b36d28] text-white font-semibold px-8 py-3.5 rounded-full transition shadow-lg shadow-gold/30">Shop Collection</a>
+        <a id="heroWa" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white/20 backdrop-blur border border-white/40 text-white font-semibold px-8 py-3.5 rounded-full transition flex items-center gap-2">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 003.4 17.3L2 22l4.8-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.8.8.8-2.7-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 01-3.7-3.2c-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+          Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST PILLS -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 mt-6">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center text-xs sm:text-sm font-semibold text-olive">
+    <div class="bg-white rounded-2xl py-3 shadow-sm">🚚 Express Pan-India Dispatch</div>
+    <div class="bg-white rounded-2xl py-3 shadow-sm">💳 Prepaid Orders Only • No COD</div>
+    <div class="bg-white rounded-2xl py-3 shadow-sm">📸 3,480+ Verified on Instagram</div>
+    <div class="bg-white rounded-2xl py-3 shadow-sm">📍 Flagship Store in Shamli</div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 pt-16 scroll-mt-20">
+  <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+    <div>
+      <p class="text-gold text-xs font-bold tracking-[.25em]">THE WINTER DROP</p>
+      <h2 class="font-serif font-bold text-3xl sm:text-4xl text-olive mt-1">Shop the Collection</h2>
+    </div>
+    <div id="tabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+  </div>
+  <p id="resultInfo" class="text-sm text-black/50 mt-3"></p>
+  <div id="grid" class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6"></div>
+  <div id="empty" class="hidden text-center py-20 text-black/50">No products match. <button class="underline text-olive font-semibold" onclick="setFilter('all')">Show all</button></div>
+</section>
+
+<!-- WHY -->
+<section class="mt-20 bg-olive text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+    <p class="text-gold text-xs font-bold tracking-[.25em] text-center">WHY THE NP LEGACY</p>
+    <h2 class="font-serif font-bold text-3xl sm:text-4xl text-center mt-2">Built Different. Shipped Carefully.</h2>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:bg-white/10 transition">
+        <div class="text-3xl">🧵</div><h3 class="font-serif text-xl font-semibold mt-4">380 GSM Premium Fabric</h3>
+        <p class="text-white/70 text-sm mt-2 leading-relaxed">Heavyweight velvet fleece that stays soft, warm and shape-retaining wash after wash.</p></div>
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:bg-white/10 transition">
+        <div class="text-3xl">📦</div><h3 class="font-serif text-xl font-semibold mt-4">100% Checked Parcel Dispatch</h3>
+        <p class="text-white/70 text-sm mt-2 leading-relaxed">Every piece is quality-checked and packed by our team before it leaves Shamli.</p></div>
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:bg-white/10 transition">
+        <div class="text-3xl">⚡</div><h3 class="font-serif text-xl font-semibold mt-4">Fast Prepaid Pan-India Shipping</h3>
+        <p class="text-white/70 text-sm mt-2 leading-relaxed">Prepaid-only means faster processing and express dispatch to every pincode.</p></div>
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:bg-white/10 transition">
+        <div class="text-3xl">❤️</div><h3 class="font-serif text-xl font-semibold mt-4">3,480+ Happy Instagram Buyers</h3>
+        <p class="text-white/70 text-sm mt-2 leading-relaxed">A growing community that trusts us. Follow <a class="underline text-gold" href="https://instagram.com/thenplegacy" target="_blank" rel="noopener">@thenplegacy</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 pt-20">
+  <div class="text-center">
+    <p class="text-gold text-xs font-bold tracking-[.25em]">CUSTOMER LOVE & PARCEL PROOF</p>
+    <h2 class="font-serif font-bold text-3xl sm:text-4xl text-olive mt-2">Straight From Our Buyers</h2>
+    <p class="text-sm text-black/50 mt-2">Parcel unboxing videos & delivery proofs are posted regularly on <a class="underline" href="https://instagram.com/thenplegacy" target="_blank" rel="noopener">Instagram</a>.</p>
+  </div>
+  <div id="reviews" class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<!-- STORE -->
+<section id="store" class="max-w-7xl mx-auto px-4 sm:px-6 pt-20 scroll-mt-20">
+  <div class="grid lg:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-sm">
+    <div class="img-zoom relative min-h-[320px] lg:min-h-full img-fallback overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1000&q=85" alt="Clothing rack at THE NP LEGACY flagship store" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-olive/70 to-transparent"></div>
+      <span class="absolute bottom-5 left-5 bg-gold text-white text-[11px] font-bold tracking-[.2em] px-4 py-1.5 rounded-full">FLAGSHIP • SHAMLI</span>
+    </div>
+    <div class="p-8 sm:p-12">
+      <p class="text-gold text-xs font-bold tracking-[.25em]">OFFLINE EXPERIENCE</p>
+      <h2 class="font-serif font-bold text-3xl sm:text-4xl text-olive mt-2 leading-tight">Visit THE NP LEGACY Store in Shamli</h2>
+      <p class="text-black/60 mt-4">Feel the 380 GSM velvet fabric, try your fit and pick your colour in person.</p>
+      <ul class="mt-6 space-y-4 text-sm">
+        <li class="flex gap-3"><span class="text-xl">📍</span><div><b>Address</b><br>Punjabi Colony, Shamli, Uttar Pradesh</div></li>
+        <li class="flex gap-3"><span class="text-xl">🕒</span><div><b>Opening Hours</b><br>11:00 AM – 9:00 PM • Open All Days</div></li>
+        <li class="flex gap-3"><span class="text-xl">📞</span><div><b>Call</b><br>+91 8265902057</div></li>
+      </ul>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="tel:+918265902057" class="bg-olive text-white font-semibold px-7 py-3.5 rounded-full hover:bg-olive/90 transition">Call 8265902057</a>
+        <a id="storeWa" target="_blank" rel="noopener" class="bg-gold text-white font-semibold px-7 py-3.5 rounded-full hover:bg-[#b36d28] transition">WhatsApp Location / Inquiry</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Punjabi+Colony+Shamli+Uttar+Pradesh" target="_blank" rel="noopener" class="border border-olive/30 text-olive font-semibold px-7 py-3.5 rounded-full hover:bg-olive/5 transition">Open in Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="mt-20 bg-ink text-white/70">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 grid md:grid-cols-4 gap-10 text-sm">
+    <div class="md:col-span-2">
+      <div class="font-serif text-2xl font-bold text-white">THE NP LEGACY</div>
+      <p class="mt-3 max-w-sm leading-relaxed">Premium unisex streetwear from Shamli, built for everyday comfort. Prepaid orders only • No COD • Express Pan-India Dispatch.</p>
+      <a href="https://instagram.com/thenplegacy" target="_blank" rel="noopener" class="inline-block mt-4 text-gold font-semibold">@thenplegacy — 3,480+ followers</a>
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-3">Shop</div>
+      <ul class="space-y-2">
+        <li><a href="#shop" data-filter="zipper" class="navlink hover:text-white">Zipper Hoodies</a></li>
+        <li><a href="#shop" data-filter="oversized" class="navlink hover:text-white">Oversized Hoodies</a></li>
+        <li><a href="#shop" data-filter="jackets" class="navlink hover:text-white">Jackets</a></li>
+        <li><a href="#shop" data-filter="pullovers" class="navlink hover:text-white">Pullovers</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-3">Contact</div>
+      <ul class="space-y-2">
+        <li>WhatsApp: +91 8265902057</li>
+        <li>Punjabi Colony, Shamli, U.P.</li>
+        <li>11:00 AM – 9:00 PM, all days</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center text-xs">© 2026 THE NP LEGACY. All rights reserved. Prepaid orders only.</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a id="floatWa" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-30 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition" aria-label="Chat on WhatsApp">
+  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 003.4 17.3L2 22l4.8-1.3A11 11 0 1020.5 3.5zM12 20a9 9 0 01-4.6-1.3l-.3-.2-2.8.8.8-2.7-.2-.3A9 9 0 1112 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 01-3.7-3.2c-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<!-- OVERLAY -->
+<div id="overlay" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50"></div>
+
+<!-- CART DRAWER -->
+<aside id="cartDrawer" class="drawer fixed top-0 right-0 h-full w-full max-w-md bg-alabaster z-[60] translate-x-full flex flex-col shadow-2xl">
+  <div class="flex items-center justify-between px-6 py-5 border-b border-black/5">
+    <h3 class="font-serif text-2xl font-bold text-olive">Your Bag</h3>
+    <button class="closeCart p-2 text-2xl leading-none" aria-label="Close">×</button>
+  </div>
+  <div class="px-6 pt-4">
+    <div id="shipText" class="text-xs font-semibold text-olive"></div>
+    <div class="h-2 bg-black/10 rounded-full mt-2 overflow-hidden"><div id="shipBar" class="h-full bg-gold rounded-full transition-all duration-500" style="width:0"></div></div>
+  </div>
+  <div id="cartItems" class="flex-1 overflow-y-auto px-6 py-4 space-y-4"></div>
+  <div id="cartFooter" class="border-t border-black/5 bg-white px-6 py-5 hidden">
+    <div class="flex justify-between text-sm"><span>Subtotal</span><span id="subTotal" class="font-semibold"></span></div>
+    <div class="flex justify-between text-sm mt-1"><span>Shipping</span><span id="shipFee" class="font-semibold"></span></div>
+    <div class="flex justify-between text-lg font-bold mt-2 text-olive"><span>Total (Prepaid)</span><span id="grandTotal"></span></div>
+    <button id="checkoutBtn" class="mt-4 w-full bg-olive text-white font-semibold py-3.5 rounded-full hover:bg-olive/90 transition">Proceed to Prepaid Checkout</button>
+    <p class="text-[11px] text-center text-black/50 mt-2">Prepaid orders only • No COD • Payment link shared on WhatsApp</p>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div id="checkoutModal" class="hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center p-0 sm:p-4">
+  <div class="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto fade-in">
+    <div class="flex justify-between items-start">
+      <div><h3 class="font-serif text-2xl font-bold text-olive">Delivery Details</h3>
+      <p class="text-xs text-black/50 mt-1">We'll send your itemized bill on WhatsApp.</p></div>
+      <button class="closeModals text-2xl leading-none p-1" aria-label="Close">×</button>
+    </div>
+    <form id="checkoutForm" class="mt-5 space-y-4" novalidate>
+      <div><label class="text-xs font-semibold">Full Name</label>
+        <input name="name" required class="mt-1 w-full border border-black/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60" placeholder="Your name"></div>
+      <div><label class="text-xs font-semibold">Mobile Number</label>
+        <input name="mobile" required inputmode="numeric" maxlength="10" class="mt-1 w-full border border-black/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60" placeholder="10-digit mobile"></div>
+      <div class="grid grid-cols-2 gap-3">
+        <div><label class="text-xs font-semibold">City</label>
+          <input name="city" required class="mt-1 w-full border border-black/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60" placeholder="City"></div>
+        <div><label class="text-xs font-semibold">Pincode</label>
+          <input name="pin" required inputmode="numeric" maxlength="6" class="mt-1 w-full border border-black/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60" placeholder="6-digit pincode"></div>
+      </div>
+      <div><label class="text-xs font-semibold">Full Address</label>
+        <textarea name="address" rows="2" required class="mt-1 w-full border border-black/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold/60" placeholder="House no., street, landmark"></textarea></div>
+      <p id="formErr" class="hidden text-xs text-red-600 font-semibold"></p>
+      <div class="bg-alabaster rounded-xl p-4 text-sm flex justify-between"><span>Payable (Prepaid)</span><b id="coTotal" class="text-olive"></b></div>
+      <button type="submit" class="w-full bg-[#25D366] hover:bg-[#1fb957] text-white font-semibold py-3.5 rounded-full transition">Confirm Prepaid Order on WhatsApp</button>
+      <p class="text-[11px] text-center text-black/50">By confirming you agree: Prepaid only, no COD. Dispatch after payment confirmation.</p>
+    </form>
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div id="qvModal" class="hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center p-0 sm:p-4">
+  <div class="bg-white w-full sm:max-w-4xl rounded-t-3xl sm:rounded-3xl overflow-hidden max-h-[92vh] overflow-y-auto fade-in relative">
+    <button class="closeModals absolute top-3 right-4 z-10 bg-white/90 w-9 h-9 rounded-full text-xl leading-none shadow" aria-label="Close">×</button>
+    <div id="qvBody" class="grid md:grid-cols-2"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast fixed bottom-24 left-1/2 -translate-x-1/2 translate-y-6 opacity-0 pointer-events-none bg-olive text-white text-sm font-medium px-5 py-3 rounded-full shadow-xl z-[80]"></div>
+
+<script>
+const WA = '918265902057';
+const U = (id,w=800)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=85`;
+const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const inr = n => '₹' + n.toLocaleString('en-IN');
+const FREE_SHIP = 1999, SHIP_FEE = 99;
+
+const PRODUCTS = [
+ {id:1,name:'Velvet Premium Zipper Hoodie — Olive Green',price:1199,mrp:2499,badge:'UNISEX • BESTSELLER',cat:['zipper','winter'],img:'photo-1556821840-3a63f95609a7',desc:'380 GSM velvet fleece zipper hoodie in deep olive. Soft-touch, heavyweight, built for the street.'},
+ {id:2,name:'Velvet Premium Zipper Hoodie — Jet Black',price:1199,mrp:2499,badge:'TRENDING',cat:['zipper','winter'],img:'photo-1578587018452-892bacefd3f2',desc:'The same 380 GSM velvet fleece in a clean jet black. Full zip, kangaroo pockets, ribbed cuffs.'},
+ {id:3,name:'Sage Green Contrast-Stripe Track Jacket',price:1299,mrp:2699,badge:'NEW DROP',cat:['jackets','winter','new'],img:'photo-1591047139829-d91aecb6caea',desc:'Retro track jacket in sage with contrast sleeve stripes. Lightweight warmth for layering.'},
+ {id:4,name:'Forest & Cream Rugby Striped Pullover',price:1099,mrp:2199,badge:'',cat:['pullovers','oversized','winter'],img:'photo-1620799140408-edc6dcb6d633',desc:'Classic rugby stripes in forest green and cream. Relaxed fit, brushed-fleece interior.'},
+ {id:5,name:'Charcoal Heavyweight Oversized Hoodie',price:1199,mrp:2399,badge:'',cat:['oversized','winter'],img:'photo-1509631179647-0177331693ae',desc:'Boxy oversized silhouette in charcoal heavyweight fleece. Drop shoulders, double-layer hood.'},
+ {id:6,name:'Sandstone Minimalist Fleece Sweatshirt',price:999,mrp:1999,badge:'',cat:['pullovers','oversized'],img:'photo-1617137968427-85924c800a22',desc:'Minimal sandstone crewneck with soft fleece lining. Pairs with everything.'},
+ {id:7,name:'Midnight Navy Full-Zip Street Jacket',price:1299,mrp:2599,badge:'NEW DROP',cat:['jackets','zipper','winter','new'],img:'photo-1489987707025-afc232f7ea0f',desc:'Deep navy full-zip street jacket with a structured collar and heavyweight feel.'},
+ {id:8,name:'Espresso Brown Drop-Shoulder Hoodie',price:1199,mrp:2399,badge:'',cat:['oversized','winter'],img:'photo-1552374196-1ab2a1c593e8',desc:'Rich espresso brown with a relaxed drop-shoulder fit and soft brushed interior.'},
+];
+
+const CATS = [
+ {label:'Zipper Hoodies',f:'zipper',img:'photo-1556821840-3a63f95609a7'},
+ {label:'Oversized Hoodies',f:'oversized',img:'photo-1509631179647-0177331693ae'},
+ {label:'Track Jackets',f:'jackets',img:'photo-1591047139829-d91aecb6caea'},
+ {label:'Striped Pullovers',f:'pullovers',img:'photo-1620799140408-edc6dcb6d633'},
+ {label:'Unisex Winterwear',f:'winter',img:'photo-1578587018452-892bacefd3f2'},
+ {label:'New Arrivals',f:'new',img:'photo-1489987707025-afc232f7ea0f'},
+];
+const TABS = [['all','All'],['zipper','Zipper Hoodies'],['oversized','Oversized Hoodies'],['jackets','Jackets'],['pullovers','Pullovers & Sweatshirts'],['wishlist','♥ Wishlist']];
+
+const REVIEWS = [
+ {n:'Aman Tyagi',c:'Shamli',t:'The velvet fabric is unreal at this price. Thick, soft and the olive colour looks even better in person. Bought two!'},
+ {n:'Rohit Verma',c:'Delhi NCR',t:'Parcel reached in 3 days, packed perfectly. XL fits exactly as per size guide. Zip quality is solid.'},
+ {n:'Harpreet Singh',c:'Chandigarh',t:'Wore it all winter, no pilling at all. Jet black velvet hoodie gets compliments every single time.'},
+ {n:'Kunal Rawat',c:'Dehradun',t:'Was unsure about ordering prepaid, but the WhatsApp support was quick and the hoodie is genuinely premium.'},
+ {n:'Sneha Chaudhary',c:'Shamli',t:'Ordered the oversized hoodie for myself. Perfect boxy fit and the fabric is super cosy. Visited the store too, great team.'},
+ {n:'Mohit Sharma',c:'Delhi NCR',t:'Checked parcel video on their Instagram before ordering and it matched exactly. Fast dispatch, good packing.'},
+];
+
+let cart = JSON.parse(localStorage.getItem('npl_cart')||'[]');
+let wish = JSON.parse(localStorage.getItem('npl_wish')||'[]');
+let filter = 'all', query = '';
+const sel = {}; // selected size per product
+const $ = s => document.querySelector(s);
+const save = () => { try{localStorage.setItem('npl_cart',JSON.stringify(cart));localStorage.setItem('npl_wish',JSON.stringify(wish));}catch(e){} };
+
+// image with fallback
+const imgTag = (id,alt,cls='',w=800) => `<img src="${U(id,w)}" alt="${alt}" loading="lazy" class="${cls}" onerror="this.style.display='none'">`;
+
+/* Category strip */
+$('#catStrip').innerHTML = CATS.map(c=>`
+ <a href="#shop" data-filter="${c.f}" class="navlink img-zoom relative shrink-0 w-32 h-40 sm:w-auto sm:h-48 rounded-2xl overflow-hidden img-fallback group">
+  ${imgTag(c.img,c.label,'absolute inset-0 w-full h-full object-cover',500)}
+  <div class="absolute inset-0 bg-gradient-to-t from-olive/85 via-olive/10 to-transparent"></div>
+  <span class="absolute bottom-3 left-3 right-3 text-white text-xs sm:text-sm font-semibold leading-tight">${c.label}</span>
+ </a>`).join('');
+
+/* Tabs */
+function renderTabs(){
+  $('#tabs').innerHTML = TABS.map(([k,l])=>`<button data-tab="${k}" class="tab whitespace-nowrap border border-black/15 bg-white rounded-full px-4 py-2 text-xs sm:text-sm font-semibold hover:border-olive transition ${filter===k?'active':''}">${l}</button>`).join('');
+}
+
+function filtered(){
+  return PRODUCTS.filter(p=>{
+    if(filter==='wishlist' && !wish.includes(p.id)) return false;
+    if(!['all','wishlist'].includes(filter) && !p.cat.includes(filter)) return false;
+    if(query && !(p.name+' '+p.cat.join(' ')).toLowerCase().includes(query)) return false;
+    return true;
+  });
+}
+
+function sizePills(id,ctx=''){
+  return ['S','M','L','XL'].map(s=>`<button data-size="${s}" data-pid="${id}" class="size-pill ${sel[id]===s?'active':''} border border-black/20 rounded-lg w-9 h-9 text-xs font-semibold hover:border-olive">${s}</button>`).join('');
+}
+
+function renderGrid(){
+  const list = filtered();
+  $('#empty').classList.toggle('hidden', list.length>0);
+  $('#resultInfo').textContent = `${list.length} piece${list.length!==1?'s':''}`+(query?` for “${query}”`:'');
+  $('#grid').innerHTML = list.map(p=>{
+    const off = Math.round((1-p.price/p.mrp)*100);
+    const liked = wish.includes(p.id);
+    return `
+    <article class="group bg-white rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 flex flex-col fade-in">
+      <div class="img-zoom relative aspect-[4/5] overflow-hidden img-fallback">
+        ${imgTag(p.img,p.name,'w-full h-full object-cover')}
+        ${p.badge?`<span class="absolute top-3 left-3 bg-olive text-white text-[9px] sm:text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-full">${p.badge}</span>`:''}
+        <span class="absolute bottom-3 left-3 bg-gold text-white text-[10px] font-bold px-2.5 py-1 rounded-full">${off}% OFF</span>
+        <button data-wish="${p.id}" class="absolute top-3 right-3 bg-white/90 w-9 h-9 rounded-full flex items-center justify-center shadow hover:scale-110 transition" aria-label="Wishlist">
+          <svg class="w-4 h-4 ${liked?'text-red-500':'text-ink'}" fill="${liked?'currentColor':'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0112 6.5 5.5 5.5 0 0121.5 12C19 16.5 12 21 12 21z"/></svg>
+        </button>
+        <button data-qv="${p.id}" class="absolute bottom-3 right-3 bg-white/95 text-olive text-[10px] sm:text-xs font-semibold px-3 py-1.5 rounded-full shadow sm:opacity-0 group-hover:opacity-100 transition">Quick View</button>
+      </div>
+      <div class="p-3 sm:p-5 flex flex-col flex-1">
+        <h3 class="font-semibold text-[13px] sm:text-[15px] leading-snug min-h-[2.6em]">${p.name}</h3>
+        <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+          <span class="text-lg sm:text-xl font-bold text-olive">${inr(p.price)}</span>
+          <span class="text-xs text-black/40 line-through">${inr(p.mrp)}</span>
+        </div>
+        <div class="mt-3 flex gap-1.5 flex-wrap" data-sizes="${p.id}">${sizePills(p.id)}</div>
+        <button data-sg="${p.id}" class="mt-2 text-[11px] text-left underline text-black/50 hover:text-olive">Size Guide</button>
+        <div class="mt-auto pt-4 grid gap-2">
+          <button data-add="${p.id}" class="bg-olive text-white text-sm font-semibold py-2.5 rounded-full hover:bg-olive/90 transition">Add to Bag</button>
+          <button data-wa="${p.id}" class="bg-[#25D366]/10 text-[#128C4B] text-sm font-semibold py-2.5 rounded-full hover:bg-[#25D366] hover:text-white transition">WhatsApp Order</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+function setFilter(f, scroll=true){
+  filter = f; renderTabs(); renderGrid();
+  if(scroll) $('#shop').scrollIntoView({behavior:'smooth'});
+}
+window.setFilter = setFilter;
+
+/* Reviews */
+$('#reviews').innerHTML = REVIEWS.map(r=>`
+ <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-xl transition-shadow">
+  <div class="text-gold tracking-widest text-sm">★★★★★</div>
+  <p class="mt-3 text-sm leading-relaxed text-black/75">“${r.t}”</p>
+  <div class="mt-5 flex items-center gap-3">
+   <div class="w-10 h-10 rounded-full bg-olive text-white font-bold flex items-center justify-center">${r.n[0]}</div>
+   <div><div class="text-sm font-semibold">${r.n}</div><div class="text-xs text-black/50">${r.c} • <span class="text-olive font-semibold">Verified Buyer</span></div></div>
+  </div>
+ </div>`).join('');
+
+/* Helpers */
+function toast(msg){const t=$('#toast');t.textContent=msg;t.style.opacity=1;t.style.transform='translate(-50%,0)';clearTimeout(toast.t);toast.t=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,24px)'},2200);}
+const prod = id => PRODUCTS.find(p=>p.id==id);
+function needSize(id){ if(!sel[id]){ toast('Please select a size first'); return true;} return false; }
+
+/* Cart */
+function addToCart(id){
+  if(needSize(id)) return false;
+  const size = sel[id];
+  const ex = cart.find(c=>c.id==id && c.size===size);
+  if(ex) ex.qty++; else cart.push({id:+id,size,qty:1});
+  save(); renderCart(); toast('Added to bag ✓'); return true;
+}
+function cartTotals(){
+  const sub = cart.reduce((a,c)=>a+prod(c.id).price*c.qty,0);
+  const ship = sub===0?0:(sub>=FREE_SHIP?0:SHIP_FEE);
+  return {sub,ship,total:sub+ship};
+}
+function renderCart(){
+  const n = cart.reduce((a,c)=>a+c.qty,0);
+  $('#cartCount').textContent = n;
+  const {sub,ship,total} = cartTotals();
+  const box = $('#cartItems');
+  if(!cart.length){
+    box.innerHTML = `<div class="text-center text-black/50 py-20"><div class="text-5xl mb-3">🛍️</div>Your bag is empty.<br><button class="closeCart mt-4 underline text-olive font-semibold">Continue shopping</button></div>`;
+    $('#cartFooter').classList.add('hidden');
+  } else {
+    $('#cartFooter').classList.remove('hidden');
+    box.innerHTML = cart.map((c,i)=>{const p=prod(c.id);return `
+     <div class="flex gap-4 bg-white rounded-2xl p-3 shadow-sm">
+      <div class="w-20 h-24 rounded-xl overflow-hidden img-fallback shrink-0">${imgTag(p.img,p.name,'w-full h-full object-cover',300)}</div>
+      <div class="flex-1 min-w-0">
+        <div class="text-sm font-semibold leading-snug">${p.name}</div>
+        <div class="text-xs text-black/50 mt-0.5">Size: ${c.size}</div>
+        <div class="flex items-center justify-between mt-2">
+          <div class="flex items-center border border-black/15 rounded-full">
+            <button data-dec="${i}" class="w-8 h-8 text-lg">−</button>
+            <span class="w-6 text-center text-sm font-semibold">${c.qty}</span>
+            <button data-inc="${i}" class="w-8 h-8 text-lg">+</button>
+          </div>
+          <div class="font-bold text-olive">${inr(p.price*c.qty)}</div>
+        </div>
+        <button data-rm="${i}" class="text-[11px] text-black/40 underline mt-1">Remove</button>
+      </div>
+     </div>`}).join('');
+  }
+  // shipping progress
+  const left = FREE_SHIP - sub;
+  $('#shipText').innerHTML = sub===0 ? `Free shipping on orders above ${inr(FREE_SHIP)}` : left>0 ? `Add <b>${inr(left)}</b> more to unlock <b>FREE shipping</b>` : `🎉 Free shipping unlocked!`;
+  $('#shipBar').style.width = Math.min(100, sub/FREE_SHIP*100)+'%';
+  $('#subTotal').textContent = inr(sub);
+  $('#shipFee').textContent = ship? inr(ship) : 'FREE';
+  $('#grandTotal').textContent = inr(total);
+  $('#coTotal').textContent = inr(total);
+}
+
+/* Wishlist */
+function toggleWish(id){
+  id=+id; wish = wish.includes(id)? wish.filter(x=>x!==id) : [...wish,id];
+  save(); updateWish(); renderGrid();
+  toast(wish.includes(id)?'Saved to wishlist ♥':'Removed from wishlist');
+}
+function updateWish(){const el=$('#wishCount');el.textContent=wish.length;el.classList.toggle('hidden',!wish.length);}
+
+/* Drawer / Modals */
+function openCart(){$('#overlay').classList.remove('hidden');$('#cartDrawer').classList.remove('translate-x-full');document.body.style.overflow='hidden';}
+function closeAll(){
+  $('#cartDrawer').classList.add('translate-x-full');
+  ['#checkoutModal','#qvModal','#overlay'].forEach(s=>$(s).classList.add('hidden'));
+  document.body.style.overflow='';
+}
+function openModal(id){$('#overlay').classList.remove('hidden');$(id).classList.remove('hidden');document.body.style.overflow='hidden';}
+
+/* Quick view + size guide */
+const GUIDE = `
+<table class="w-full text-xs text-center mt-3 border border-black/10 rounded-xl overflow-hidden">
+ <thead class="bg-olive text-white"><tr><th class="py-2">Size</th><th>Chest (in)</th><th>Length (in)</th><th>Shoulder (in)</th></tr></thead>
+ <tbody>
+  <tr class="border-t"><td class="py-2 font-semibold">S</td><td>38</td><td>25</td><td>17</td></tr>
+  <tr class="border-t bg-alabaster"><td class="py-2 font-semibold">M</td><td>40</td><td>26</td><td>17.5</td></tr>
+  <tr class="border-t"><td class="py-2 font-semibold">L</td><td>42</td><td>27</td><td>18</td></tr>
+  <tr class="border-t bg-alabaster"><td class="py-2 font-semibold">XL</td><td>44</td><td>28</td><td>18.5</td></tr>
+ </tbody>
+</table>
+<p class="text-[11px] text-black/50 mt-2">Measurements are garment dimensions and may vary by ±0.5 in. Between sizes? Size up for a relaxed street fit, or ask us on WhatsApp.</p>`;
+
+function openQV(id, guideFirst=false){
+  const p = prod(id), off = Math.round((1-p.price/p.mrp)*100);
+  $('#qvBody').innerHTML = `
+   <div class="relative aspect-[4/5] md:aspect-auto md:min-h-[520px] img-fallback">${imgTag(p.img,p.name,'absolute inset-0 w-full h-full object-cover',1000)}
+     ${p.badge?`<span class="absolute top-4 left-4 bg-olive text-white text-[10px] font-bold tracking-wider px-3 py-1 rounded-full">${p.badge}</span>`:''}</div>
+   <div class="p-6 sm:p-9">
+    <p class="text-gold text-xs font-bold tracking-[.2em]">THE NP LEGACY</p>
+    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-olive mt-1 leading-tight">${p.name}</h3>
+    <div class="mt-3 flex items-baseline gap-3"><span class="text-3xl font-extrabold text-olive">${inr(p.price)}</span><span class="line-through text-black/40">${inr(p.mrp)}</span><span class="bg-gold/15 text-gold text-xs font-bold px-2 py-1 rounded-full">${off}% OFF</span></div>
+    <p class="mt-4 text-sm text-black/70 leading-relaxed">${p.desc}</p>
+    <ul class="mt-3 text-sm text-black/70 space-y-1"><li>• 380 GSM premium fleece • Unisex fit</li><li>• Prepaid only • Express pan-India dispatch</li></ul>
+    <div class="mt-5 text-xs font-semibold">Select Size</div>
+    <div class="mt-2 flex gap-2" data-sizes="${p.id}">${sizePills(p.id)}</div>
+    <div class="mt-4 text-xs font-bold tracking-wider text-olive">SIZE GUIDE</div>
+    ${GUIDE}
+    <div class="mt-6 grid sm:grid-cols-2 gap-3">
+      <button data-add="${p.id}" data-close class="bg-olive text-white font-semibold py-3 rounded-full hover:bg-olive/90">Add to Bag</button>
+      <button data-wa="${p.id}" class="bg-[#25D366] text-white font-semibold py-3 rounded-full hover:bg-[#1fb957]">WhatsApp Order</button>
+    </div>
+   </div>`;
+  openModal('#qvModal');
+  if(guideFirst) setTimeout(()=>$('#qvBody').querySelector('table')?.scrollIntoView({behavior:'smooth',block:'center'}),100);
+}
+
+function syncSizes(id){
+  document.querySelectorAll(`[data-sizes="${id}"]`).forEach(w=>{w.innerHTML=sizePills(id);});
+}
+
+/* Order via WhatsApp (single item) */
+function waOrder(id){
+  if(needSize(id)) return;
+  const p = prod(id);
+  const msg = `Hello THE NP LEGACY! 👋\nI want to order:\n\n🧥 ${p.name}\n📏 Size: ${sel[id]}\n💰 Price: ${inr(p.price)} (MRP ${inr(p.mrp)})\n\nPlease share the prepaid payment details. Thank you!`;
+  window.open(waLink(msg),'_blank');
+}
+
+/* Event delegation */
+document.addEventListener('click', e=>{
+  const t = e.target;
+  const nav = t.closest('.navlink'); if(nav){ const f=nav.dataset.filter; $('#mobileMenu').classList.add('hidden'); if(f){ e.preventDefault(); setFilter(f); } return; }
+  const tab = t.closest('[data-tab]'); if(tab){ setFilter(tab.dataset.tab,false); return; }
+  const size = t.closest('[data-size]'); if(size){ const id=size.dataset.pid; sel[id]=size.dataset.size; syncSizes(id); return; }
+  const add = t.closest('[data-add]'); if(add){ const ok=addToCart(add.dataset.add); if(ok && add.hasAttribute('data-close')){ closeAll(); openCart(); } return; }
+  const wa = t.closest('[data-wa]'); if(wa){ waOrder(wa.dataset.wa); return; }
+  const w = t.closest('[data-wish]'); if(w){ toggleWish(w.dataset.wish); return; }
+  const qv = t.closest('[data-qv]'); if(qv){ openQV(qv.dataset.qv); return; }
+  const sg = t.closest('[data-sg]'); if(sg){ openQV(sg.dataset.sg,true); return; }
+  const inc = t.closest('[data-inc]'); if(inc){ cart[inc.dataset.inc].qty++; save(); renderCart(); return; }
+  const dec = t.closest('[data-dec]'); if(dec){ const i=+dec.dataset.dec; cart[i].qty--; if(cart[i].qty<1) cart.splice(i,1); save(); renderCart(); return; }
+  const rm = t.closest('[data-rm]'); if(rm){ cart.splice(+rm.dataset.rm,1); save(); renderCart(); return; }
+  if(t.closest('.closeCart')||t.closest('.closeModals')||t.id==='overlay'){ closeAll(); return; }
+});
+
+$('#cartBtn').onclick = openCart;
+$('#menuBtn').onclick = ()=>$('#mobileMenu').classList.toggle('hidden');
+$('#searchBtn').onclick = ()=>{const p=$('#searchPanel');p.classList.toggle('hidden');if(!p.classList.contains('hidden'))$('#searchInput').focus();else{query='';$('#searchInput').value='';renderGrid();}};
+$('#searchInput').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();renderGrid();if(query)$('#shop').scrollIntoView({behavior:'smooth'});});
+$('#wishBtn').onclick = ()=>{ if(!wish.length){toast('Tap the ♥ on any product to save it');return;} setFilter('wishlist'); };
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();});
+
+/* Checkout */
+$('#checkoutBtn').onclick = ()=>{ if(!cart.length) return; $('#cartDrawer').classList.add('translate-x-full'); openModal('#checkoutModal'); };
+$('#checkoutForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const f = new FormData(e.target), err = $('#formErr');
+  const name=f.get('name').trim(), mobile=f.get('mobile').trim(), city=f.get('city').trim(), pin=f.get('pin').trim(), addr=f.get('address').trim();
+  const bad = !name?'Please enter your name.' : !/^[6-9]\d{9}$/.test(mobile)?'Enter a valid 10-digit mobile number.' : !city?'Please enter your city.' : !/^\d{6}$/.test(pin)?'Enter a valid 6-digit pincode.' : !addr?'Please enter your address.' : '';
+  if(bad){err.textContent=bad;err.classList.remove('hidden');return;}
+  err.classList.add('hidden');
+  const {sub,ship,total} = cartTotals();
+  const lines = cart.map((c,i)=>{const p=prod(c.id);return `${i+1}. ${p.name}\n   Size: ${c.size} | Qty: ${c.qty} × ${inr(p.price)} = ${inr(p.price*c.qty)}`}).join('\n');
+  const msg = `🛍️ *NEW PREPAID ORDER — THE NP LEGACY*\n\n*ITEMS*\n${lines}\n\n*BILL*\nSubtotal: ${inr(sub)}\nShipping: ${ship?inr(ship):'FREE'}\n*Total (Prepaid): ${inr(total)}*\n\n*DELIVERY DETAILS*\nName: ${name}\nMobile: ${mobile}\nAddress: ${addr}\nCity: ${city} - ${pin}\n\nPlease share the payment link/UPI details. I understand this is a prepaid order (No COD).`;
+  window.open(waLink(msg),'_blank');
+  toast('Opening WhatsApp with your order…');
+});
+
+/* Static WA links */
+const generic = waLink('Hello THE NP LEGACY! I would like to know more about your Velvet Premium Zipper Hoodies.');
+$('#heroWa').href = waLink('Hello THE NP LEGACY! I want to order the Velvet Premium Zipper Hoodie (Flat ₹1,199). Please share available colours and sizes.');
+$('#storeWa').href = waLink('Hello THE NP LEGACY! Please share the exact location of your Shamli store (Punjabi Colony) and any inquiry details.');
+$('#floatWa').href = generic;
+
+/* Init */
+renderTabs(); renderGrid(); renderCart(); updateWish();
+</script>
+</body>
+</html>
